@@ -28,17 +28,24 @@ public class MainActivity extends AppCompatActivity {
             return true;
         });
 
-        // При первом запуске показываем главную
+        // При первом запуске показываем экран входа БЕЗ нижней навигации
         if (savedInstanceState == null) {
-            bottomNav.setSelectedItemId(R.id.nav_home);
+            bottomNav.setVisibility(View.GONE);
+            open(new LoginFragment(), false);
         }
 
-        // Edge-to-Edge отступы
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            bottomNav.setPadding(bars.left, 0, bars.right, bars.bottom);
+            v.setPadding(bars.left, bars.top, bars.right, 0);
+            bottomNav.setPadding(0, 0, 0, bars.bottom);
             return insets;
         });
+    }
+
+    /** Переход в основное приложение после входа/регистрации */
+    public void goToApp() {
+        bottomNav.setVisibility(View.VISIBLE);
+        bottomNav.setSelectedItemId(R.id.nav_home);
     }
 
     public void open(Fragment f, boolean backStack) {
