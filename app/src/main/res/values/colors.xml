@@ -1,5 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Основные цвета -->
+    <color name="purple">#6C5CE7</color>
+    <color name="purple_dark">#5847D6</color>
+    <color name="purple_light">#8B7CF6</color>
+    <color name="purple_soft">#E7E3FA</color>
+    <color name="purple_card">#7B6CF0</color>
+
+    <!-- Фоны -->
+    <color name="bg">#F3F2FA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="stroke">#E4E2F0</color>
+
+    <!-- Текст -->
+    <color name="text_dark">#2B2A40</color>
+    <color name="text_gray">#9491AE</color>
+
+    <!-- Статусы -->
+    <color name="green">#2FA86B</color>
+    <color name="green_bg">#DDF6EA</color>
+    <color name="red">#E05B5B</color>
+    <color name="red_bg">#FBE3E3</color>
+    <color name="orange">#F59E0B</color>
+    <color name="orange_bg">#FDF0DC</color>
+
+    <!-- Для навигации -->
+    <color name="nav_active">#6C5CE7</color>
+    <color name="nav_inactive">#9491AE</color>
 </resources>
