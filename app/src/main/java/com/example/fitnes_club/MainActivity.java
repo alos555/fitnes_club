@@ -43,9 +43,17 @@ public class MainActivity extends AppCompatActivity {
     }
 
     /** Переход в основное приложение после входа/регистрации */
+    /** Переход в основное приложение после входа/регистрации */
     public void goToApp() {
+        goToTab(R.id.nav_home);
+    }
+
+    /** Переключение на вкладку с очисткой истории назад */
+    public void goToTab(int menuId) {
+        getSupportFragmentManager().popBackStack(null,
+                androidx.fragment.app.FragmentManager.POP_BACK_STACK_INCLUSIVE);
         bottomNav.setVisibility(View.VISIBLE);
-        bottomNav.setSelectedItemId(R.id.nav_home);
+        bottomNav.setSelectedItemId(menuId);
     }
 
     public void open(Fragment f, boolean backStack) {
